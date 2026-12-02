@@ -1,0 +1,92 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Tăng kích thước đầu vào lên 640px và mở khóa sâu hơn (freeze 5) trên dữ liệu FDA + dán vật thể để bắt xe và người ở xa.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.25,
+      "scale": 0.25,
+      "mosaic": 0.4
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 1,
+      "paste_person": 2
+    },
+    "iterations": 700,
+    "imgsz": 640,
+    "freeze": 5
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 90
+  },
+  "device": "0",
+  "train_seconds": 137,
+  "labels": "6068ce959909",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 9,
+        "fp": 6,
+        "ap50": 45.4,
+        "recall": 36.0,
+        "precision": 60.0
+      },
+      "car": {
+        "support": 100,
+        "tp": 68,
+        "fp": 9,
+        "ap50": 77.1,
+        "recall": 68.0,
+        "precision": 88.3
+      },
+      "all": {
+        "support": 125,
+        "tp": 77,
+        "fp": 15,
+        "ap50": 61.2,
+        "recall": 61.6,
+        "precision": 83.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 7,
+        "ap50": 98.6,
+        "recall": 95.5,
+        "precision": 75.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 9,
+        "ap50": 99.2,
+        "recall": 97.9,
+        "precision": 83.9
+      }
+    }
+  }
+}

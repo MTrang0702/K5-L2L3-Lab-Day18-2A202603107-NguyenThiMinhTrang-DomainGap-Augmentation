@@ -1,0 +1,88 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Chỉ dùng augmentation đơn giản (lật ngang, chỉnh màu HSV, dịch chuyển và thu phóng nhẹ) trên tập trộn ban ngày.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.35,
+      "hsv_v": 0.3,
+      "scale": 0.25,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 106,
+  "labels": "6068ce959909",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 8,
+        "fp": 17,
+        "ap50": 21.4,
+        "recall": 32.0,
+        "precision": 32.0
+      },
+      "car": {
+        "support": 100,
+        "tp": 62,
+        "fp": 16,
+        "ap50": 70.6,
+        "recall": 62.0,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 125,
+        "tp": 70,
+        "fp": 33,
+        "ap50": 46.0,
+        "recall": 56.0,
+        "precision": 68.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.4,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 97.5,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "thu1",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Trộn 30 ảnh thật (lặp 2 lần) với 90 ảnh mô phỏng ban ngày đã lọc bỏ ảnh lỗi bus chưa gán nhãn.",
+    "real": 2,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 60,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "6068ce959909",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 5,
+        "fp": 6,
+        "ap50": 38.9,
+        "recall": 20.0,
+        "precision": 45.5
+      },
+      "car": {
+        "support": 100,
+        "tp": 58,
+        "fp": 16,
+        "ap50": 65.5,
+        "recall": 58.0,
+        "precision": 78.4
+      },
+      "all": {
+        "support": 125,
+        "tp": 63,
+        "fp": 22,
+        "ap50": 52.2,
+        "recall": 50.4,
+        "precision": 74.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 97.9,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 3,
+        "ap50": 98.7,
+        "recall": 95.8,
+        "precision": 93.9
+      }
+    }
+  }
+}
