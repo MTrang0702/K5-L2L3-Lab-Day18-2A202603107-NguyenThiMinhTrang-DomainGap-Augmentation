@@ -1,0 +1,13 @@
+{
+  "note": "Tăng ảnh mô phỏng sạch lên 190 (gồm cả đêm/mưa/sương mù sau khi lọc bus) để so sánh tỷ lệ trộn.",
+  "real": 2,
+  "synth": {
+    "count": 190,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

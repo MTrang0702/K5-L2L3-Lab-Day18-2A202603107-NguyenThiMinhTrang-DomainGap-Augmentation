@@ -1,0 +1,21 @@
+{
+  "note": "Chỉ dùng augmentation đơn giản (lật ngang, chỉnh màu HSV, dịch chuyển và thu phóng nhẹ) trên tập trộn ban ngày.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.35,
+    "hsv_v": 0.3,
+    "scale": 0.25,
+    "translate": 0.1
+  },
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

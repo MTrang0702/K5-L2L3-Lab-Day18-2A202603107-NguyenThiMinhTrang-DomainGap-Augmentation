@@ -1,0 +1,25 @@
+{
+  "note": "Chuyển phong cách FDA từ ảnh thật sang ảnh mô phỏng kết hợp dán thêm người đi bộ và ô tô để giảm domain gap.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.25,
+    "scale": 0.25,
+    "mosaic": 0.4
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 1,
+    "paste_person": 2
+  },
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

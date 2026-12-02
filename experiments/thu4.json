@@ -1,0 +1,23 @@
+{
+  "note": "Bổ sung augmentation nâng cao online (mosaic và mixup) trên cấu hình trộn ban ngày để tăng đa dạng bối cảnh.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.35,
+    "hsv_v": 0.3,
+    "scale": 0.3,
+    "translate": 0.1,
+    "mosaic": 0.6,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}
